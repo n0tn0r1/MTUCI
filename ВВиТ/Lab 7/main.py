@@ -1,5 +1,3 @@
-"""Демонстрация вычислений и проверок assert."""
-
 from calculations import analyze_numbers, calculate_average, count_positive, find_max
 
 
